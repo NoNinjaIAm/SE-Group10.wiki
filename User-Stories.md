@@ -11,6 +11,7 @@ As a user, I would like to be able to register a new Fruhb account using my emai
 -	If the user enters valid credentials, they are redirected to the Home Page and are now logged into their new account.
 -	Error Scenario: If the user enters a poor password, invalid email address, or not unique username, then the user will be displayed an error message.
 
+***
 
 ## **User Story 2:** As a user, I would like to be able to login to my Fruhb account.
 -	The user starts on the Home Page when not logged into their account.
@@ -20,6 +21,7 @@ As a user, I would like to be able to register a new Fruhb account using my emai
 -	If the information is correct, the user is logged into their account and sent to the home screen.
 -	Error Scenario: If the user enters credentials that are incorrect, then an error message will be displayed to the user instead of them being logged in. If the user’s account information is incorrect a certain number of times then the account will be locked.
 
+***
 
 ## **User Story 3:** 
 As a user, I would like to be able to log out of my Fruhb account.
@@ -28,6 +30,7 @@ As a user, I would like to be able to log out of my Fruhb account.
 -	On the settings page, the user clicks the “Log Out” button.
 -	The user is redirected to the home screen and is no longer logged into their account.
 
+***
 
 ## **User Story 4:** 
 As a user, I would like to be able to search for a specific item that I want and add that item to my cart. 
@@ -39,6 +42,7 @@ As a user, I would like to be able to search for a specific item that I want and
 -	If the user types a valid search word, then the user will be shown related items to what they have searched for.
 -	The user finds the item they want, and they press the ‘+’ button next to their item of choice to add that item to their cart. 
 
+***
 
 ## **User Story 5:** 
 As a user, I would like to be able to edit the quantity of items in my cart as well as remove an item from my cart.
@@ -49,6 +53,7 @@ As a user, I would like to be able to edit the quantity of items in my cart as w
 -	Beside any item in the user’s cart, there will be a text box representing the amount of the given item the user has in their cart. The user can edit the text box to change the quantity.
 -	The user clicks the ‘-‘ button above any given item to completely remove the item from their cart.
 
+***
 
 ## **User Story 6:** 
 As a user, I would like to be able to purchase the items that are in my cart.
@@ -59,6 +64,7 @@ As a user, I would like to be able to purchase the items that are in my cart.
 -	The user will click on the “Purchase” button and be sent to the order history page where the user can see the purchase they just made at the top of the page.
 -	Error Scenario: The user will get an error message if their payment information was either invalid or if their payment couldn’t be completed for any reason. 
 
+***
 
 ## **User Story 7:** 
 As a user, I want to be able to access the settings page to edit my account information.
@@ -68,6 +74,7 @@ As a user, I want to be able to access the settings page to edit my account info
 -	The user edits their account by clicking one of these buttons and typing their new information into the popup box.
 -	Error Scenario: The user tries to change their username, password, or email into something that is invalid based on each criterion. This will result in an error message displaying.
 
+***
 
 ## **User Story 8:** 
 As a user, I want to view my order history from my previous transactions.
@@ -76,6 +83,7 @@ As a user, I want to view my order history from my previous transactions.
 -	The user can see a list of their previous transactions on the order history page, and they can scroll down and view older transactions. The user can also directly see exactly what they bought from those transactions and how much they spent.
 -	Alternate Scenario: If the user has not made any transactions with the account they are currently using, then nothing will display on the page except a message letting the user know that their history is empty.
 
+***
 
 ## **User Story 9:** 
 As a user, I would like to be able to reset my password if I forget it.
@@ -83,6 +91,7 @@ As a user, I would like to be able to reset my password if I forget it.
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
 -	The user clicks on the “Logout” button then they are logged out of their account, and they are redirected to the home page. 
 
+***
 
 ## **User Story 10:** 
 As a user, I want to have the option to delete my account if I choose too.
