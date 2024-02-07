@@ -13,7 +13,8 @@ As a user, I would like to be able to register a new Fruhb account using my emai
 
 ***
 
-## **User Story 2:** As a user, I would like to be able to login to my Fruhb account.
+## **User Story 2:** 
+As a user, I would like to be able to login to my Fruhb account.
 -	The user starts on the Home Page when not logged into their account.
 -	The user clicks the profile icon on the top bar of the screen.
 -	The user clicks on the “Login” button and is directed to the Login Page.
