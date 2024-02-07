@@ -1,5 +1,4 @@
 # Welcome to the SE-Group10 wiki!
-## ---------------------------  Sprint 1  ------------------------------------------
 
 ### GitHub/ Branch Structure
                        main
