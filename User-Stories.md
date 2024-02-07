@@ -1,7 +1,5 @@
-3.3	**User Stories:**
-
-
-3.3.1	**User Story 1:** As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
+## **User Story 1:** 
+As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
 -	The user starts on the Home Page of the website, not logged into an account.
 -	The user clicks on the profile icon on the top bar section.
 -	The user clicks on the “Login” button.
@@ -14,7 +12,7 @@
 -	Error Scenario: If the user enters a poor password, invalid email address, or not unique username, then the user will be displayed an error message.
 
 
-3.3.2	**User Story 2:** As a user, I would like to be able to login to my Fruhb account.
+## **User Story 2:** As a user, I would like to be able to login to my Fruhb account.
 -	The user starts on the Home Page when not logged into their account.
 -	The user clicks the profile icon on the top bar of the screen.
 -	The user clicks on the “Login” button and is directed to the Login Page.
@@ -23,14 +21,16 @@
 -	Error Scenario: If the user enters credentials that are incorrect, then an error message will be displayed to the user instead of them being logged in. If the user’s account information is incorrect a certain number of times then the account will be locked.
 
 
-3.3.3	**User Story 3:** As a user, I would like to be able to log out of my Fruhb account.
+## **User Story 3:** 
+As a user, I would like to be able to log out of my Fruhb account.
 -	The user starts on the home page and is logged into their account.
 -	The user clicks the gear icon at the top bar of the page and is sent to the Settings Page.
 -	On the settings page, the user clicks the “Log Out” button.
 -	The user is redirected to the home screen and is no longer logged into their account.
 
 
-3.3.4	**User Story 4:** As a user, I would like to be able to search for a specific item that I want and add that item to my cart. 
+## **User Story 4:** 
+As a user, I would like to be able to search for a specific item that I want and add that item to my cart. 
 -	The user starts on the Home Page of the website.
 -	The user clicks on the search box located on the top bar of the screen.
 -	The user types in the name of the item they are searching for.
@@ -40,7 +40,8 @@
 -	The user finds the item they want, and they press the ‘+’ button next to their item of choice to add that item to their cart. 
 
 
-3.3.5	**User Story 5:** As a user, I would like to be able to edit the quantity of items in my cart as well as remove an item from my cart.
+## **User Story 5:** 
+As a user, I would like to be able to edit the quantity of items in my cart as well as remove an item from my cart.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the cart icon at the top bar on the screen and is taken to the cart page.
 -	On the cart page, the user can see the items they have added to their cart.
@@ -49,7 +50,8 @@
 -	The user clicks the ‘-‘ button above any given item to completely remove the item from their cart.
 
 
-3.3.6	**User Story 6:** As a user, I would like to be able to purchase the items that are in my cart.
+## **User Story 6:** 
+As a user, I would like to be able to purchase the items that are in my cart.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the cart icon at the top bar on the screen and is taken to the cart page.
 -	The user will click on the “Proceed to Payment” button and be sent to the payment information page.
@@ -58,7 +60,8 @@
 -	Error Scenario: The user will get an error message if their payment information was either invalid or if their payment couldn’t be completed for any reason. 
 
 
-3.3.7	**User Story 7:** As a user, I want to be able to access the settings page to edit my account information.
+## **User Story 7:** 
+As a user, I want to be able to access the settings page to edit my account information.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
 -	The user sees their account information with buttons next to them that say “edit.”
@@ -66,20 +69,23 @@
 -	Error Scenario: The user tries to change their username, password, or email into something that is invalid based on each criterion. This will result in an error message displaying.
 
 
-3.3.8	**User Story 8:** As a user, I want to view my order history from my previous transactions.
+## **User Story 8:** 
+As a user, I want to view my order history from my previous transactions.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the “Order History” button on the front page of the website and is redirected to the order history page.
 -	The user can see a list of their previous transactions on the order history page, and they can scroll down and view older transactions. The user can also directly see exactly what they bought from those transactions and how much they spent.
 -	Alternate Scenario: If the user has not made any transactions with the account they are currently using, then nothing will display on the page except a message letting the user know that their history is empty.
 
 
-3.3.9	**User Story 9:** As a user, I would like to be able to reset my password if I forget it.
+## **User Story 9:** 
+As a user, I would like to be able to reset my password if I forget it.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
 -	The user clicks on the “Logout” button then they are logged out of their account, and they are redirected to the home page. 
 
 
-3.3.10	**User Story 10:** As a user, I want to have the option to delete my account if I choose too.
+## **User Story 10:** 
+As a user, I want to have the option to delete my account if I choose too.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
 -	The user clicks on the “Delete Account” button and is then shown a message asking them to reenter their account password followed by a text box.
