@@ -1,4 +1,4 @@
-3.3	# **User Stories:**
+3.3	**User Stories:**
 
 
 3.3.1	**User Story 1:** As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
