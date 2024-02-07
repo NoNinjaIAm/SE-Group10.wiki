@@ -1,4 +1,4 @@
-# -------------------------- Meeting 1 ---------------------------------
+# -------------------------- Meeting 1 -------------------------------
 ## Intro SE Meeting 1/27/2024 from 2:00pm - 3:14pm.
 
 For this week, we will focus on getting the SRS Template done. They should be done by the next meeting.
@@ -7,7 +7,7 @@ Shawn will set up the readme file and the wiki.
 
 ***
 
-# -------------------------- Meeting 2 ---------------------------------
+# -------------------------- Meeting 2 ------------------------------
 ## 2/4/2024 from 7:00pm - 8:03pm.
 
 * The Wiki & Readme Shawn will do at lab
