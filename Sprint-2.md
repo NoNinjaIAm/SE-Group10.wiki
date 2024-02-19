@@ -20,5 +20,12 @@ Shawn => state & class diagrams
 ***
 
 # Meeting 2 
-## 2/4/2024 from 7:00pm - 8:03pm.
+## 2/18/2024 from 6:30pm - 7:49pm.
+
+Progress update
+* Nicholas => Done
+* Ethan => Web arch. left
+* Shawn => 7 State diagrams left, 2 UML class diagrams left
+* Tate => 
+Continue diagrams and start on other milestones
 
