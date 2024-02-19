@@ -34,7 +34,8 @@ Shawn => state & class diagrams
 Progress update
 * Nicholas => Done
 * Ethan => Web arch. left
-* Shawn => needs to draw 7 State diagrams, 2 UML class diagrams left
-* Tate => 
+* Shawn => Needs to draw 7 State diagrams, 2 UML class diagrams left
+* Tate => All diagrams left
+
 Continue diagrams and start on other milestones
 
