@@ -12,8 +12,11 @@
 -------------------------- Meeting 1.5 ---------------------------------
 
 Nicholas Jones => use case diagrams
+
 Ethan => sequence & web architecture
+
 Tate => activity & component-level
+
 Shawn => state & class diagrams
 
 
