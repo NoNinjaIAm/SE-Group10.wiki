@@ -1,11 +1,9 @@
 # Meeting 1
-## 1/27/2024 from 2:00pm - 3:14pm.
+## 2/10/2024 from 5:00pm - 7:23pm.
 
-Ethan and Nicholas, come up with a general layout and color scheme before lab. The second half of the week you guys can split your time between making the html & css file and a few UML diagrams.
+Ethan and Nicholas, come up with a general layout and color scheme before lab. In the second half of the week, you can split your time between making the html & css files and a few UML diagrams.
 
-I’ll send you two some notes on making the website a bit more adaptive. I had some trouble with that when I made mine so that’ll give you a boost
-
-I’ll set up the most of the backend (python file and file layout) for Flask in the first half of this week
+I’ll set up most of the backend (python file and file layout) for Flask in the first half of this week
 
 Tate, create the tables listed on the SRS document. I think they are in section 2. Also create some helper functions in python for grabbing and storing data in the database. I’ll talk to you individually about the set up and input sanitizing.
 
