@@ -1,13 +1,13 @@
 # Diagrams
 
 ## Use Case Diagrams
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/add-to-cart.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/use-case.png)
 ***
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/change-password.png)
-***
+
 ## Class Diagrams
 ![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/class-diagrams.png)
 ***
+
 ## Sequence Diagrams
 ![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/sequence_diagrams/account-deletion.png)
 ***
@@ -28,6 +28,7 @@
 ![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/sequence_diagrams/user-registration.png)
 ***
 ![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/sequence_diagrams/view-order-history.png)
+***
 
 ## State Diagrams
 ![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/state_diagrams/add-to-cart.png)
