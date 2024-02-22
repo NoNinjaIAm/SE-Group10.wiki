@@ -53,17 +53,17 @@
 ***
 
 ## Activity Diagrams
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/diagram-export-2-21-2024-7_00_59-PM.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/activity_diagram_login.png)
 ***
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/diagram-export-2-21-2024-7_01_11-PM.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/activity_diagram_navigation.png)
 ***
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/diagram-export-2-21-2024-7_01_19-PM.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/activity_diagram_home.png)
 ***
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/diagram-export-2-21-2024-7_01_27-PM.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/activity_diagram_orders.png)
 ***
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/diagram-export-2-21-2024-7_01_35-PM.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/activity_diagram_settings.png)
 ***
-![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/diagram-export-2-21-2024-7_01_47-PM.png)
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ActivityDiagrams/activity_diagram_cart.png)
 ***
 
 ## Web Architecture
