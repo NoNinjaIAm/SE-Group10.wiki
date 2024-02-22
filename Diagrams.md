@@ -72,4 +72,8 @@
 
 
 ## Component Diagrams
-N/A
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ComponentDiagrams/component_diagram_user_layer.png)
+***
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ComponentDiagrams/component_diagram_server_layer.png)
+***
+![](https://github.com/NoNinjaIAm/SE-Group10/blob/main/wiki_files/ComponentDiagrams/diagram-export-2-21-2024-6_11_29-PM.png)
