@@ -1,14 +1,15 @@
 # Meeting 1
 ## 2/24/2024 from 5:00pm - 5:18pm.
+### Development
+* Tate => Helper functions and data generation
+* Shawn => Support Nicholas and Ethan
+* Ethan => Work on pages
+* Nicholas => Work on pages
 
-Tate => Helper functions and data generation
-Shawn => Support Nicholas and Ethan
-Ethan => Work on pages
-Nicholas => Work on pages
+### Document
+* Shawn => Section 1.1.1 & Section 1.3
+* Tate => Section 2.1 & Section 4.1
 
-*Document* 
-Shawn => Section 1.1.1 & Section 1.3
-Tate => Section 2.1 & Section 4.1
 
 We have three weeks so we are going to take it slow but steady. Our main focus is getting the website up and getting the ball rolling on the test document. The polishing of the website and testing it will happen in the coming weeks.
 
