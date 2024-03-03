@@ -16,4 +16,4 @@ We have three weeks so we are going to take it slow but steady. Our main focus i
 ***
 
 # Meeting 2
-## 3/2/2024 from 5:30pm - 6:18pm.
+## 3/2/2024 from 5:30pm - 6:38pm.
