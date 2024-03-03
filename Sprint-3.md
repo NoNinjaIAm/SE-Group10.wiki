@@ -14,3 +14,6 @@
 We have three weeks so we are going to take it slow but steady. Our main focus is getting the website up and getting the ball rolling on the test document. The polishing of the website and testing it will happen in the coming weeks.
 
 ***
+
+# Meeting 2
+## 3/2/2024 from 5:30pm - 6:18pm.
