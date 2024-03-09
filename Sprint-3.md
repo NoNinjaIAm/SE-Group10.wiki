@@ -17,12 +17,12 @@ We have three weeks so we are going to take it slow but steady. Our main focus i
 
 # Meeting 2
 ## 3/2/2024 from 5:30pm - 6:38pm.
-Developing
+### Developing
 * Tate => Helper functions and data generation
 * Shawn => Support Nicholas and Ethan
 * Ethan => Finish current pages
 * Nicholas => Adding functionality to pages
 
-Document 
+### Document 
 * Shawn => Section 1.3 & Section 2.2
 * Tate => Section 2.1 & Section 4.1
