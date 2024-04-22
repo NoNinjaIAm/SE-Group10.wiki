@@ -8,13 +8,18 @@ Software Used:
 - CircleCI - integrated testing environment tool
 
 ## Database Testing and Backend Testing 
-For testing the database helper functions, we used Pytest. 3 of the 18 test functions we wrote were designed to fail while the rest pass. This Pytest file is primarily designed to test for errors in logic.
+For testing the database helper functions and backend functionality, we used Pytest. Some of our tests were designed to fail. These Pytest files are primarily designed to test for errors in logic.
 
-test_sql_functions.py located in the main branch:
-![image](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/24b7764b-023d-4165-82f5-40cbec14c9cd)
-![image](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/aa6165ee-9c1c-485e-8185-fd90efb86c25)
+test_sql_functions.py, test_backend_helpers.py, and test_sql_functions located in the main branch execution image:
+![TestingPic1](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/b1078425-9ee8-4194-9035-b8cda689335f)
+![TestingPic2](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/742ba9c3-1ab6-40d0-861b-2954002f9d20)
+![TestingPic3](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/110da72a-73fb-4c32-9f69-52567467b81d)
+![TestingPic4](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/3cc4884f-8d03-456d-817d-badf61e
+![TestingPic5](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/0c51314c-7fad-4fd5-99f0-7d4a84997075)
+d94ab)
 
-## User Story Testing
+## User Story Test
+ing
 ### **Testing User Story 1:** 
 As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
 -	The user starts on the Home Page of the website, not logged into an account.
