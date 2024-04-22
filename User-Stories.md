@@ -87,10 +87,10 @@ As a user, I want to view my order history from my previous transactions.
 ***
 
 ## **User Story 9:** 
-As a user, I would like to be able to reset my password if I forget it.
+As a user, I would like to be able to have the option to delete my account.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
--	The user clicks on the “Logout” button then they are logged out of their account, and they are redirected to the home page. 
+-	The user clicks on the “DELETE ACCOUNT” button then their account is deleted.
 
 ***
 
