@@ -13,4 +13,109 @@ test_sql_functions.py located in the main branch:
 ![image](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/24b7764b-023d-4165-82f5-40cbec14c9cd)
 ![image](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/aa6165ee-9c1c-485e-8185-fd90efb86c25)
 
+## User Story Testing
+### **Testing User Story 1:** 
+As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
+-	The user starts on the Home Page of the website, not logged into an account.
+-	The user clicks on the profile icon on the top bar section.
+-	The user clicks on the “Login” button.
+-	The user is redirected to the Login page.
+-	The user clicks on the “Register a new account” button.
+-	The user is redirected to the Register Page.
+-	The user fills out the text boxes: username, password, confirm password, shipping address, and zip code.
+-	The user clicks the “Create Account” button.
+-	If the user enters valid credentials, they are redirected to the Home Page and are now logged into their new account.
+-	Error Scenario: If the user enters a poor password, invalid email address, or not unique username, then the user will be displayed an error message.
+
+***
+
+### **Testing User Story 2:** 
+As a user, I would like to be able to login to my Fruhb account.
+-	The user starts on the Home Page when not logged into their account.
+-	The user clicks the profile icon on the top bar of the screen.
+-	The user clicks on the “Login” button and is directed to the Login Page.
+-	The user types in their username/email address into the first text field and then their password into the second text field.
+-	If the information is correct, the user is logged into their account and sent to the home screen.
+-	Error Scenario: If the user enters credentials that are incorrect, then an error message will be displayed to the user instead of them being logged in. If the user’s account information is incorrect a certain number of times then the account will be locked.
+
+***
+
+### **Testing User Story 3:** 
+As a user, I would like to be able to log out of my Fruhb account.
+-	The user starts on the home page and is logged into their account.
+-	The user clicks the gear icon at the top bar of the page and is sent to the Settings Page.
+-	On the settings page, the user clicks the “Log Out” button.
+-	The user is redirected to the home screen and is no longer logged into their account.
+
+***
+
+### **Testing User Story 4:** 
+As a user, I would like to be able to search for a specific item that I want and add that item to my cart. 
+-	The user starts on the Home Page of the website.
+-	The user clicks on the search box located on the top bar of the screen.
+-	The user types in the name of the item they are searching for.
+-	The user clicks the search button and is directed to the search page.
+-	Error Scenario: If the user’s search key doesn’t correspond to any item in the database, then the user will be given a message asking the user to try another item.
+-	If the user types a valid search word, then the user will be shown related items to what they have searched for.
+-	The user finds the item they want, and they press the ‘+’ button next to their item of choice to add that item to their cart. 
+
+***
+
+### **Testing User Story 5:** 
+As a user, I would like to be able to edit the quantity of items in my cart as well as remove an item from my cart.
+-	The user starts on the Home Page of the website (Logged into their account).
+-	The user clicks on the cart icon at the top bar on the screen and is taken to the cart page.
+-	On the cart page, the user can see the items they have added to their cart.
+-	Alternate Scenario: If the user hasn’t added any items to their cart yet, then the user will not have anything displayed on the cart page except for a message telling the user to add an item to their cart first.
+-	Beside any item in the user’s cart, there will be a text box representing the amount of the given item the user has in their cart. The user can edit the text box to change the quantity.
+-	The user clicks the ‘-‘ button above any given item to completely remove the item from their cart.
+
+***
+
+### **Testing User Story 6:** 
+As a user, I would like to be able to purchase the items that are in my cart.
+-	The user starts on the Home Page of the website (Logged into their account).
+-	The user clicks on the cart icon at the top bar on the screen and is taken to the cart page.
+-	The user will click on the “Proceed to Payment” button and be sent to the payment information page.
+-	On the new page, the user will enter their payment information into the given text fields.
+-	The user will click on the “Purchase” button and be sent to the order history page where the user can see the purchase they just made at the top of the page.
+-	Error Scenario: The user will get an error message if their payment information was either invalid or if their payment couldn’t be completed for any reason. 
+
+***
+
+### **Testing User Story 7:** 
+As a user, I want to be able to access the settings page to edit my account information.
+-	The user starts on the Home Page of the website (Logged into their account).
+-	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
+-	The user sees their account information with buttons next to them that say “edit.”
+-	The user edits their account by clicking one of these buttons and typing their new information into the popup box.
+-	Error Scenario: The user tries to change their username, password, or email into something that is invalid based on each criterion. This will result in an error message displaying.
+
+***
+
+### **Testing User Story 8:** 
+As a user, I want to view my order history from my previous transactions.
+-	The user starts on the Home Page of the website (Logged into their account).
+-	The user clicks on the “Order History” button on the front page of the website and is redirected to the order history page.
+-	The user can see a list of their previous transactions on the order history page, and they can scroll down and view older transactions. The user can also directly see exactly what they bought from those transactions and how much they spent.
+-	Alternate Scenario: If the user has not made any transactions with the account they are currently using, then nothing will display on the page except a message letting the user know that their history is empty.
+
+***
+
+### **Testing User Story 9:** 
+As a user, I would like to be able to have the option to delete my account.
+-	The user starts on the Home Page of the website (Logged into their account).
+-	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
+-	The user clicks on the “DELETE ACCOUNT” button then their account is deleted.
+
+***
+
+### **Testing User Story 10:** 
+As a user, I want to have the option to delete my account if I choose too.
+-	The user starts on the Home Page of the website (Logged into their account).
+-	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
+-	The user clicks on the “Delete Account” button and is then shown a message asking them to reenter their account password followed by a text box.
+-	When the user reenters their password, they are redirected to the home page after their account has successfully been deleted.
+-	Error Scenario: If the user does not enter the correct password, the user will be displayed an error message, and they will not be allowed to delete their account.
+
 
