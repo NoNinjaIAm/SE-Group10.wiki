@@ -5,8 +5,9 @@ Software Used:
 - W3af – security and compliance testing 
 - Selenium – web testing 
 - PyTest – unit testing 
+- CircleCI - integrated testing environment tool
 
-## Database Function Testing
+## Database Testing and Backend Testing 
 For testing the database helper functions, we used Pytest. 3 of the 18 test functions we wrote were designed to fail while the rest pass. This Pytest file is primarily designed to test for errors in logic.
 
 test_sql_functions.py located in the main branch:
