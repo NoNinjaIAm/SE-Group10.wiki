@@ -32,6 +32,8 @@ As a user, I would like to be able to register a new Fruhb account using my emai
 -	If the user enters valid credentials, they are redirected to the Home Page and are now logged into their new account.
 -	Error Scenario: If the user enters a poor password, invalid email address, or not unique username, then the user will be displayed an error message.
 
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/8d04762c-95bb-4a3c-bd05-bde07dfb52af
+
 ***
 
 ### **Testing User Story 2:** 
