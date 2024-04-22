@@ -16,7 +16,6 @@ test_sql_functions.py, test_backend_helpers.py, and test_sql_functions located i
 ![TestingPic3](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/110da72a-73fb-4c32-9f69-52567467b81d)
 ![TestingPic4](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/cc0967aa-f94c-423b-82ef-197329e29b0a)
 ![TestingPic5](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/0c51314c-7fad-4fd5-99f0-7d4a84997075)
-d94ab)
 
 ## User Story Test
 ing
