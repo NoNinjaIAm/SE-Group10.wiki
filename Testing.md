@@ -18,7 +18,6 @@ test_sql_functions.py, test_backend_helpers.py, and test_sql_functions located i
 ![TestingPic5](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/0c51314c-7fad-4fd5-99f0-7d4a84997075)
 
 ## User Story Test
-ing
 ### **Testing User Story 1:** 
 As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
 -	The user starts on the Home Page of the website, not logged into an account.
