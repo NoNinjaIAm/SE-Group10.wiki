@@ -10,7 +10,9 @@ Software Used:
 ## Database Testing and Backend Testing 
 For testing the database helper functions and backend functionality, we used Pytest. Some of our tests were designed to fail. These Pytest files are primarily designed to test for errors in logic.
 
-test_sql_functions.py: [test_sql_functions.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_sql_functions.py), test_backend_helpers.py: [test_backend_helpers.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend_helpers.py), and test_backend.py: [test_backend.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend.py) located in the main branch execution image:
+test_sql_functions.py: [test_sql_functions.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_sql_functions.py), test_backend_helpers.py: [test_backend_helpers.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend_helpers.py), and test_backend.py: [test_backend.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend.py) located in the main branch.
+
+Execution image:
 ![TestingPic1](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/b1078425-9ee8-4194-9035-b8cda689335f)
 ![TestingPic2](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/742ba9c3-1ab6-40d0-861b-2954002f9d20)
 ![TestingPic3](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/110da72a-73fb-4c32-9f69-52567467b81d)
@@ -18,7 +20,7 @@ test_sql_functions.py: [test_sql_functions.py](https://github.com/NoNinjaIAm/SE-
 ![TestingPic5](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/0c51314c-7fad-4fd5-99f0-7d4a84997075)
 
 ## User Story Test
-### **Testing User Story 1:** 
+### **Testing User Story 1: [User_Story_1](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_1.py)** 
 As a user, I would like to be able to register a new Fruhb account using my email address and with my shipping address.
 -	The user starts on the Home Page of the website, not logged into an account.
 -	The user clicks on the profile icon on the top bar section.
@@ -35,7 +37,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/8d04762c-95bb-4a3c-bd0
 
 ***
 
-### **Testing User Story 2:** 
+### **Testing User Story 2: [User_Story_2](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_2.py)** 
 As a user, I would like to be able to login to my Fruhb account.
 -	The user starts on the Home Page when not logged into their account.
 -	The user clicks the profile icon on the top bar of the screen.
@@ -48,7 +50,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/e36a8099-06b3-40b5-8cf
 
 ***
 
-### **Testing User Story 3:** 
+### **Testing User Story 3: [User_Story_3](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_3.py)** 
 As a user, I would like to be able to log out of my Fruhb account.
 -	The user starts on the home page and is logged into their account.
 -	The user clicks the gear icon at the top bar of the page and is sent to the Settings Page.
@@ -60,7 +62,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/17ce0304-7156-45c2-9eb
 
 ***
 
-### **Testing User Story 4:** 
+### **Testing User Story 4: [User_Story_4](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_4.py)** 
 As a user, I would like to be able to search for a specific item that I want and add that item to my cart. 
 -	The user starts on the Home Page of the website.
 -	The user clicks on the search box located on the top bar of the screen.
@@ -75,7 +77,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/9631a01f-75be-4a01-8a9
 
 ***
 
-### **Testing User Story 5:** 
+### **Testing User Story 5: [User_Story_5](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_5.py)** 
 As a user, I would like to be able to edit the quantity of items in my cart as well as remove an item from my cart.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the cart icon at the top bar on the screen and is taken to the cart page.
@@ -89,7 +91,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/cdf7cfd7-2780-40a3-952
 
 ***
 
-### **Testing User Story 6:** 
+### **Testing User Story 6: [User_Story_6](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_6.py)** 
 As a user, I would like to be able to purchase the items that are in my cart.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the cart icon at the top bar on the screen and is taken to the cart page.
@@ -103,7 +105,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/5b907c4b-2cc5-4d74-b3c
 
 ***
 
-### **Testing User Story 7:** 
+### **Testing User Story 7: [User_Story_7](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_7.py)** 
 As a user, I want to be able to access the settings page to edit my account information.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
@@ -116,7 +118,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/ca012ccf-90ec-482b-814
 
 ***
 
-### **Testing User Story 8:** 
+### **Testing User Story 8: [User_Story_8](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_8.py)** 
 As a user, I want to view my order history from my previous transactions.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the “Order History” button on the front page of the website and is redirected to the order history page.
@@ -127,7 +129,7 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/43635925-f24c-456c-acd
 
 ***
 
-### **Testing User Story 9:** 
+### **Testing User Story 9: [User_Story_9](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_9.py)** 
 As a user, I would like to be able to have the option to delete my account.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
@@ -135,7 +137,7 @@ As a user, I would like to be able to have the option to delete my account.
 
 ***
 
-### **Testing User Story 10:** 
+### **Testing User Story 10: [User_Story_10](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_10.py)** 
 As a user, I want to have the option to delete my account if I choose too.
 -	The user starts on the Home Page of the website (Logged into their account).
 -	The user clicks on the gear icon at the top bar on the screen and is taken to the settings page.
