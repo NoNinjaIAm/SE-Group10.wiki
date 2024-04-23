@@ -45,6 +45,8 @@ As a user, I would like to be able to login to my Fruhb account.
 -	If the information is correct, the user is logged into their account and sent to the home screen.
 -	Error Scenario: If the user enters credentials that are incorrect, then an error message will be displayed to the user instead of them being logged in. If the user’s account information is incorrect a certain number of times then the account will be locked.
 
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/e36a8099-06b3-40b5-8cf9-4fd1640962ab
+
 ***
 
 ### **Testing User Story 3:** 
@@ -53,6 +55,9 @@ As a user, I would like to be able to log out of my Fruhb account.
 -	The user clicks the gear icon at the top bar of the page and is sent to the Settings Page.
 -	On the settings page, the user clicks the “Log Out” button.
 -	The user is redirected to the home screen and is no longer logged into their account.
+
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/17ce0304-7156-45c2-9ebb-5bd7c187594c
 
 ***
 
@@ -66,6 +71,9 @@ As a user, I would like to be able to search for a specific item that I want and
 -	If the user types a valid search word, then the user will be shown related items to what they have searched for.
 -	The user finds the item they want, and they press the ‘+’ button next to their item of choice to add that item to their cart. 
 
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/9631a01f-75be-4a01-8a92-0cf363e631df
+
 ***
 
 ### **Testing User Story 5:** 
@@ -76,6 +84,9 @@ As a user, I would like to be able to edit the quantity of items in my cart as w
 -	Alternate Scenario: If the user hasn’t added any items to their cart yet, then the user will not have anything displayed on the cart page except for a message telling the user to add an item to their cart first.
 -	Beside any item in the user’s cart, there will be a text box representing the amount of the given item the user has in their cart. The user can edit the text box to change the quantity.
 -	The user clicks the ‘-‘ button above any given item to completely remove the item from their cart.
+
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/cdf7cfd7-2780-40a3-9529-4a1ae0b0ebfa
 
 ***
 
@@ -88,6 +99,9 @@ As a user, I would like to be able to purchase the items that are in my cart.
 -	The user will click on the “Purchase” button and be sent to the order history page where the user can see the purchase they just made at the top of the page.
 -	Error Scenario: The user will get an error message if their payment information was either invalid or if their payment couldn’t be completed for any reason. 
 
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/5b907c4b-2cc5-4d74-b3c4-782e73bc30f7
+
 ***
 
 ### **Testing User Story 7:** 
@@ -98,6 +112,9 @@ As a user, I want to be able to access the settings page to edit my account info
 -	The user edits their account by clicking one of these buttons and typing their new information into the popup box.
 -	Error Scenario: The user tries to change their username, password, or email into something that is invalid based on each criterion. This will result in an error message displaying.
 
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/ca012ccf-90ec-482b-8149-3e9f150cb4bb
+
 ***
 
 ### **Testing User Story 8:** 
@@ -106,6 +123,8 @@ As a user, I want to view my order history from my previous transactions.
 -	The user clicks on the “Order History” button on the front page of the website and is redirected to the order history page.
 -	The user can see a list of their previous transactions on the order history page, and they can scroll down and view older transactions. The user can also directly see exactly what they bought from those transactions and how much they spent.
 -	Alternate Scenario: If the user has not made any transactions with the account they are currently using, then nothing will display on the page except a message letting the user know that their history is empty.
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/43635925-f24c-456c-acdc-9c51155fa69a
 
 ***
 
@@ -124,5 +143,10 @@ As a user, I want to have the option to delete my account if I choose too.
 -	The user clicks on the “Delete Account” button and is then shown a message asking them to reenter their account password followed by a text box.
 -	When the user reenters their password, they are redirected to the home page after their account has successfully been deleted.
 -	Error Scenario: If the user does not enter the correct password, the user will be displayed an error message, and they will not be allowed to delete their account.
+
+
+Video for 9 and 10: 
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/39fd53f8-318a-4a17-9655-b63d776dd850
 
 
