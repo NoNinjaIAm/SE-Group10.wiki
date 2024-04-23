@@ -10,7 +10,7 @@ Software Used:
 ## Database Testing and Backend Testing 
 For testing the database helper functions and backend functionality, we used Pytest. Some of our tests were designed to fail. These Pytest files are primarily designed to test for errors in logic.
 
-test_sql_functions.py, test_backend_helpers.py, and test_sql_functions located in the main branch execution image:
+test_sql_functions.py: [test_sql_functions.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_sql_functions.py), test_backend_helpers.py: [test_backend_helpers.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend_helpers.py), and test_backend.py: [test_backend.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend.py) located in the main branch execution image:
 ![TestingPic1](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/b1078425-9ee8-4194-9035-b8cda689335f)
 ![TestingPic2](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/742ba9c3-1ab6-40d0-861b-2954002f9d20)
 ![TestingPic3](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/110da72a-73fb-4c32-9f69-52567467b81d)
