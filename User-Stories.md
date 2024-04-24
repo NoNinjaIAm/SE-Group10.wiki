@@ -102,7 +102,7 @@ As a user, I want to have the option to delete my account if I choose too.
 -	When the user reenters their password, they are redirected to the home page after their account has successfully been deleted.
 -	Error Scenario: If the user does not enter the correct password, the user will be displayed an error message, and they will not be allowed to delete their account.
 
-### **Testing User Story 11:**
+## **Testing User Story 11:**
 
 As a admin, I would like to block users and approve requests
 - The admin logs into their admin account
