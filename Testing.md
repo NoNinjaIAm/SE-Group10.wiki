@@ -148,9 +148,9 @@ https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/083d8255-9c23-4e85-bc8
 ### **Testing User Story 11: [User_Story_11](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_11.py)**
 
 As a admin, I would like to block users and approve requests
--	The admin logs into their admin account.
--       The admin can view all of the accounts on user page.
--       The user can directly block or approve requests through this screen.
+- The admin logs into their admin account.
+- The admin can view all of the accounts on user page.
+- The user can directly block or approve requests through this screen.
 
 
 https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/5c2893de-3386-4ac0-86d7-81ccd7657d35
