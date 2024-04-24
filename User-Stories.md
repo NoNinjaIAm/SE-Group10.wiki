@@ -105,7 +105,7 @@ As a user, I want to have the option to delete my account if I choose too.
 ### **Testing User Story 11:**
 
 As a admin, I would like to block users and approve requests
--	The admin logs into their admin account
--       The admin can view all of the accounts on user page
--       The user can directly block or approve requests through this screen.
+- The admin logs into their admin account
+- The admin can view all of the accounts on user page
+- The user can directly block or approve requests through this screen.
 
