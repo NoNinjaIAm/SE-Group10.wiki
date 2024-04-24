@@ -13,11 +13,7 @@ For testing the database helper functions and backend functionality, we used Pyt
 test_sql_functions.py: [test_sql_functions.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_sql_functions.py), test_backend_helpers.py: [test_backend_helpers.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend_helpers.py), and test_backend.py: [test_backend.py](https://github.com/NoNinjaIAm/SE-Group10/blob/main/test_backend.py) located in the main branch.
 
 Execution image:
-![TestingPic1](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/b1078425-9ee8-4194-9035-b8cda689335f)
-![TestingPic2](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/742ba9c3-1ab6-40d0-861b-2954002f9d20)
-![TestingPic3](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/110da72a-73fb-4c32-9f69-52567467b81d)
-![TestingPic4](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/cc0967aa-f94c-423b-82ef-197329e29b0a)
-![TestingPic5](https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/0c51314c-7fad-4fd5-99f0-7d4a84997075)
+![image](https://github.com/NoNinjaIAm/SE-Group10/assets/95384480/82a80e0a-76f6-4f11-9e35-f01c73874762)
 
 ## User Story Test
 ### **Testing User Story 1: [User_Story_1](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_1.py)** 
