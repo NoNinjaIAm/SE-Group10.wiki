@@ -29,7 +29,8 @@ As a user, I would like to be able to register a new Fruhb account using my emai
 -	If the user enters valid credentials, they are redirected to the Home Page and are now logged into their new account.
 -	Error Scenario: If the user enters a poor password, invalid email address, or not unique username, then the user will be displayed an error message.
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/8d04762c-95bb-4a3c-bd05-bde07dfb52af
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/c154df60-f315-4951-a12c-c00490877241
 
 ***
 
@@ -42,7 +43,8 @@ As a user, I would like to be able to login to my Fruhb account.
 -	If the information is correct, the user is logged into their account and sent to the home screen.
 -	Error Scenario: If the user enters credentials that are incorrect, then an error message will be displayed to the user instead of them being logged in. If the user’s account information is incorrect a certain number of times then the account will be locked.
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/e36a8099-06b3-40b5-8cf9-4fd1640962ab
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/693dc814-24e3-426d-8bd2-88b8e0984d60
 
 ***
 
@@ -54,8 +56,7 @@ As a user, I would like to be able to log out of my Fruhb account.
 -	The user is redirected to the home screen and is no longer logged into their account.
 
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/17ce0304-7156-45c2-9ebb-5bd7c187594c
-
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/87ac83bb-39ed-4375-8f21-3d68fb7d1073
 ***
 
 ### **Testing User Story 4: [User_Story_4](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_4.py)** 
@@ -69,8 +70,7 @@ As a user, I would like to be able to search for a specific item that I want and
 -	The user finds the item they want, and they press the ‘+’ button next to their item of choice to add that item to their cart. 
 
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/9631a01f-75be-4a01-8a92-0cf363e631df
-
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/911af618-89fb-4be8-b6f1-90f289ab3a77
 ***
 
 ### **Testing User Story 5: [User_Story_5](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_5.py)** 
@@ -82,9 +82,7 @@ As a user, I would like to be able to edit the quantity of items in my cart as w
 -	Beside any item in the user’s cart, there will be a text box representing the amount of the given item the user has in their cart. The user can edit the text box to change the quantity.
 -	The user clicks the ‘-‘ button above any given item to completely remove the item from their cart.
 
-
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/cdf7cfd7-2780-40a3-9529-4a1ae0b0ebfa
-
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/303b2847-eb73-4ad0-8c5b-f12c55d80f6e
 ***
 
 ### **Testing User Story 6: [User_Story_6](https://github.com/NoNinjaIAm/SE-Group10/blob/main/User_Story_Testing/User_Story_6.py)** 
@@ -97,7 +95,7 @@ As a user, I would like to be able to purchase the items that are in my cart.
 -	Error Scenario: The user will get an error message if their payment information was either invalid or if their payment couldn’t be completed for any reason. 
 
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/5b907c4b-2cc5-4d74-b3c4-782e73bc30f7
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/fbd4dd40-eea5-4988-99ff-abf5b1125de6
 
 ***
 
@@ -110,7 +108,7 @@ As a user, I want to be able to access the settings page to edit my account info
 -	Error Scenario: The user tries to change their username, password, or email into something that is invalid based on each criterion. This will result in an error message displaying.
 
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/ca012ccf-90ec-482b-8149-3e9f150cb4bb
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/3d36df8b-ba87-456d-9869-5d0669459eff
 
 ***
 
@@ -121,7 +119,7 @@ As a user, I want to view my order history from my previous transactions.
 -	The user can see a list of their previous transactions on the order history page, and they can scroll down and view older transactions. The user can also directly see exactly what they bought from those transactions and how much they spent.
 -	Alternate Scenario: If the user has not made any transactions with the account they are currently using, then nothing will display on the page except a message letting the user know that their history is empty.
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/43635925-f24c-456c-acdc-9c51155fa69a
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/223a53f1-c3dc-4514-9d54-0ae079535924
 
 ***
 
@@ -144,6 +142,8 @@ As a user, I want to have the option to delete my account if I choose too.
 
 Video for 9 and 10: 
 
-https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/39fd53f8-318a-4a17-9655-b63d776dd850
+
+https://github.com/NoNinjaIAm/SE-Group10/assets/113543858/083d8255-9c23-4e85-bc84-323fa3529c4d
+
 
 
